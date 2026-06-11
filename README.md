@@ -13,7 +13,7 @@ admin panel for editing everything without a redeploy.
 
 - Live now: https://mbsdashboard.pages.dev (production). Custom domain `david.mbsdoc.com` is added in the Cloudflare dashboard (step 6).
 - Repo: https://github.com/shizzoobies/mbsdashboard
-- Cloudflare resources: Pages project `mbsdashboard`, D1 database `mbsdashboard` (id 23cea59b-38b6-4290-80ce-ad4fa9da3d06), R2 bucket `mbsdashboard-images` (pending: enable R2 on the account, then create the bucket and uncomment the binding in wrangler.toml).
+- Cloudflare resources: Pages project `mbsdashboard`, D1 database `mbsdashboard` (id 23cea59b-38b6-4290-80ce-ad4fa9da3d06), R2 bucket `mbsdashboard-images` (live, file uploads enabled).
 - Admin token: the Pages secret ADMIN_TOKEN, currently a temporary value. Rotate it with `wrangler pages secret put ADMIN_TOKEN --project-name mbsdashboard`, then redeploy.
 - Heads up: Cloudflare Access is not configured yet, so the dashboard is publicly viewable. Set it up (step 7) before adding sensitive links or sharing the URL widely.
 
