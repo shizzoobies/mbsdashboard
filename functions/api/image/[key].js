@@ -2,6 +2,7 @@
 // file extension, so there is nothing meaningful to enumerate and these are
 // safe to read without a token. Cached hard since keys are immutable.
 export async function onRequestGet({ env, params }) {
+  if (!env.IMAGES) return new Response("Image storage is not enabled.", { status: 503 });
   const key = String(params.key || "");
   if (!/^[A-Za-z0-9._-]+$/.test(key)) {
     return new Response("Bad key.", { status: 400 });

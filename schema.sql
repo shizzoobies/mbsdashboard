@@ -1,6 +1,6 @@
 -- MBS Hub: link storage schema (Cloudflare D1).
--- Apply locally:  wrangler d1 execute mbs-hub --local  --file=./schema.sql
--- Apply remote:   wrangler d1 execute mbs-hub --remote --file=./schema.sql
+-- Apply locally:  wrangler d1 execute mbsdashboard --local  --file=./schema.sql
+-- Apply remote:   wrangler d1 execute mbsdashboard --remote --file=./schema.sql
 
 CREATE TABLE IF NOT EXISTS links (
   id          INTEGER PRIMARY KEY AUTOINCREMENT,

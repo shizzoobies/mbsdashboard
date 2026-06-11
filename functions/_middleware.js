@@ -1,6 +1,6 @@
 // Baseline security headers on every response.
 //
-// The production subdomain (hub.mbsdoc.com) sits behind Cloudflare Access, which
+// The production subdomain (david.mbsdoc.com) sits behind Cloudflare Access, which
 // authenticates the provider before any request reaches these functions. Write
 // endpoints add a second layer by requiring the ADMIN_TOKEN bearer token (see
 // functions/lib/auth.js). This middleware just hardens the response headers.

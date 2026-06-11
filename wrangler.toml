@@ -1,20 +1,21 @@
-name = "mbs-hub"
+name = "mbsdashboard"
 compatibility_date = "2025-06-01"
 pages_build_output_dir = "public"
 
 # D1: link storage.
-# Create it once with `wrangler d1 create mbs-hub`, then paste the printed
-# database_id below (it is safe to commit, it is not a secret).
 [[d1_databases]]
 binding = "DB"
-database_name = "mbs-hub"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_name = "mbsdashboard"
+database_id = "23cea59b-38b6-4290-80ce-ad4fa9da3d06"
 
 # R2: uploaded card images.
-# Create it once with `wrangler r2 bucket create mbs-hub-images`.
-[[r2_buckets]]
-binding = "IMAGES"
-bucket_name = "mbs-hub-images"
+# R2 must be enabled on the account first (Cloudflare dashboard, R2, Enable R2).
+# Then create the bucket and uncomment the binding, and redeploy, to turn on file uploads:
+#   wrangler r2 bucket create mbsdashboard-images
+# Until then, admins can paste external image URLs instead of uploading files.
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "mbsdashboard-images"
 
 # ADMIN_TOKEN is a secret and is NOT stored here. Set it with:
 #   wrangler pages secret put ADMIN_TOKEN

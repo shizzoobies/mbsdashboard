@@ -1,8 +1,8 @@
 -- MBS Hub: starter cards.
 -- Most URLs are placeholders ('#') and get real values later through /admin.
 -- The pharmacy pricing reference and the public site carry live URLs now.
--- Apply locally:  wrangler d1 execute mbs-hub --local  --file=./seed.sql
--- Apply remote:   wrangler d1 execute mbs-hub --remote --file=./seed.sql
+-- Apply locally:  wrangler d1 execute mbsdashboard --local  --file=./seed.sql
+-- Apply remote:   wrangler d1 execute mbsdashboard --remote --file=./seed.sql
 
 INSERT INTO links (title, description, url, image_url, category, sort_order, is_active, created_at, updated_at) VALUES
 ('Practice Better', 'EHR, scheduling, and patient charts.', '#', NULL, 'Clinical', 1, 1, strftime('%Y-%m-%dT%H:%M:%SZ','now'), strftime('%Y-%m-%dT%H:%M:%SZ','now')),

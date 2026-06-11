@@ -16,6 +16,13 @@ export async function onRequestPost({ request, env }) {
   const denied = await requireToken(request, env);
   if (denied) return denied;
 
+  if (!env.IMAGES) {
+    return Response.json(
+      { error: "Image upload is not enabled yet. Paste an image URL instead." },
+      { status: 503 }
+    );
+  }
+
   const type = (request.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
   if (!EXT[type]) {
     return Response.json(

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-House rules for the MBS Provider Hub (hub.mbsdoc.com).
+House rules for the MBS Provider Hub (david.mbsdoc.com).
 
 ## Hard rules
 - No em dashes anywhere: code, comments, UI copy, README, commit messages, seed data.
