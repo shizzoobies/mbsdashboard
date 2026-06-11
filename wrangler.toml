@@ -1,0 +1,21 @@
+name = "mbs-hub"
+compatibility_date = "2025-06-01"
+pages_build_output_dir = "public"
+
+# D1: link storage.
+# Create it once with `wrangler d1 create mbs-hub`, then paste the printed
+# database_id below (it is safe to commit, it is not a secret).
+[[d1_databases]]
+binding = "DB"
+database_name = "mbs-hub"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# R2: uploaded card images.
+# Create it once with `wrangler r2 bucket create mbs-hub-images`.
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "mbs-hub-images"
+
+# ADMIN_TOKEN is a secret and is NOT stored here. Set it with:
+#   wrangler pages secret put ADMIN_TOKEN
+# For local dev, put it in .dev.vars (gitignored).
